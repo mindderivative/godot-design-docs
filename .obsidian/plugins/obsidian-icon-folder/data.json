@@ -1,0 +1,47 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "LiCircle",
+      "LiLayoutDashboard",
+      "LiSquareKanban"
+    ],
+    "recentlyUsedIconsSize": 10,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "Task Board.md": "LiSquareKanban",
+  "Dashboard.md": "LiLayoutDashboard",
+  "Documentation/Scene Structure/GameRoot (Node)": "LiCircle",
+  "Documentation/Scene Structure/GameRoot (Node)/01 - Systems (Node)": "LiCircle",
+  "Documentation/Scene Structure/GameRoot (Node)/02 - World (Node2D) (Layer 0)": {
+    "iconName": "LiCircle",
+    "iconColor": "#007bff"
+  },
+  "Documentation/Scene Structure/GameRoot (Node)/03 - HudLayer (CanvasLayer) (Layer 10)": "LiCircle",
+  "Documentation/Scene Structure/GameRoot (Node)/04 - PauseLayer (CanvasLayer) (Layer 20)": "LiCircle",
+  "Documentation/Scene Structure/GameRoot (Node)/05 - TransitionLayer (CanvasLayer) (Layer 100)": "LiCircle",
+  "Documentation/Scene Structure/GameRoot (Node)/06 - DebugLayer (CanvasLayer) (Layer 128)": "LiCircle"
+}

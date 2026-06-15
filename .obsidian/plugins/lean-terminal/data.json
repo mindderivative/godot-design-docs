@@ -1,0 +1,85 @@
+{
+  "shellPath": "",
+  "shellPathWin": "",
+  "shellPathMac": "",
+  "shellPathLinux": "",
+  "startupCommand": "",
+  "fontSize": 12,
+  "fontFamily": "Menlo, Monaco, 'Courier New', monospace",
+  "lineHeight": 1,
+  "theme": "auto",
+  "backgroundColor": "",
+  "cursorBlink": true,
+  "cursorStyle": "block",
+  "copyOnSelect": false,
+  "scrollback": 5000,
+  "ribbonIcon": "terminal",
+  "defaultLocation": "bottom",
+  "notifyOnCompletion": false,
+  "notificationSound": "beep",
+  "notificationVolume": 50,
+  "searchShortcut": "Ctrl+Alt+F",
+  "persistBuffer": true,
+  "recentSessionsMax": 10,
+  "recentSessions": [
+    {
+      "name": "Terminal 1",
+      "color": "",
+      "cwd": "/home/phil/Godot-Design-Docs",
+      "bufferSerial": "\u001b[36;1m           \u001b[30m.\u001b[36m-------------------------:\u001b[0m                    \u001b[36;1mphil\u001b[0m@\u001b[36;1mhive\r\n          .\u001b[32m+=\u001b[36m========================.\u001b[0m                    ---------\r\n\u001b[36;1m         :\u001b[32m++\u001b[36m===\u001b[32m++===\u001b[36m===============-       :\u001b[32m++\u001b[36m-\u001b[0m           \u001b[36;1mOS\u001b[0m: CachyOS x86_64\r\n\u001b[36;1m        :\u001b[32m*++\u001b[36m====\u001b[32m+++++==\u001b[36m===========-        .==:\u001b[0m           \u001b[36;1mHost\u001b[0m: AI Series (1.0)\r\n\u001b[36;1m       -\u001b[32m*+++\u001b[36m=====\u001b[32m+***++=\u001b[36m=========:\u001b[0m                        \u001b[36;1mKernel\u001b[0m: Linux 7.0.12-1-cachyos\r\n\u001b[36;1m      =\u001b[32m*++++=\u001b[36m=======------------:\u001b[0m                         \u001b[36;1mUptime\u001b[0m: 6 hours, 51 mins\r\n\u001b[36;1m     =\u001b[32m*+++++=\u001b[36m====-                     \u001b[30m...\u001b[0m                \u001b[36;1mPackages\u001b[0m: 1724 (pacman)\r\n\u001b[36;1m   .\u001b[32m+*+++++\u001b[36m=-===:                    .\u001b[32m=+++=\u001b[36m:\u001b[0m              \u001b[36;1mShell\u001b[0m: fish 4.7.1\r\n\u001b[36;1m  :\u001b[32m++++\u001b[36m=====-==:                     -***\u001b[32m**\u001b[36m+\u001b[0m              \u001b[36;1mDisplay (G24M2020G)\u001b[0m: 1920x1080 in 24\", 60 Hz [External] *\r\n\u001b[36;1m :\u001b[32m++=\u001b[36m=======-=.                      .=+**+\u001b[30m.\u001b[0m              \u001b[36;1mDisplay (G24M2020G)\u001b[0m: 1920x1080 in 24\", 60 Hz [External]\r\n\u001b[36;1m.\u001b[32m+\u001b[36m==========-.                          \u001b[30m.\u001b[0m                 \u001b[36;1mDE\u001b[0m: KDE Plasma 6.6.5\r\n\u001b[36;1m :\u001b[32m+++++++\u001b[36m====-                                \u001b[30m.\u001b[36m--==-\u001b[30m.\u001b[0m     \u001b[36;1mWM\u001b[0m: KWin (Wayland)\r\n\u001b[36;1m  :\u001b[32m++\u001b[36m==========.                             \u001b[30m:\u001b[32m+++++++\u001b[30m:\u001b[0m    \u001b[36;1mWM Theme\u001b[0m: Breeze\r\n\u001b[30;1m   \u001b[36m.-===========.                            =*****+*+\u001b[0m    \u001b[36;1mTheme\u001b[0m: Breeze (Dark) [Qt], Breeze-Dark [GTK2], Breeze [GTK3]\r\n\u001b[36;1m    .-===========:                           .+*****+:\u001b[0m    \u001b[36;1mIcons\u001b[0m: breeze-dark [Qt], breeze-dark [GTK2/3/4]\r\n\u001b[36;1m      -=======\u001b[32m++++\u001b[36m:::::::::::::::::::::::::-:  \u001b[30m.\u001b[36m---:\u001b[0m      \u001b[36;1mFont\u001b[0m: Noto Sans (10pt) [Qt], Noto Sans (10pt) [GTK2/3/4]\r\n\u001b[36;1m       :======\u001b[32m++++\u001b[36m====\u001b[32m+++******************=.\u001b[0m             \u001b[36;1mCursor\u001b[0m: breeze (24px)\r\n\u001b[32;1m        \u001b[36m:=====\u001b[32m+++\u001b[36m==========\u001b[32m++++++++++++++*-\u001b[0m               \u001b[36;1mTerminal\u001b[0m: electron\r\n\u001b[32;1m         \u001b[36m.====\u001b[32m++\u001b[36m==============\u001b[32m++++++++++*-\u001b[0m                \u001b[36;1mCPU\u001b[0m: AMD Ryzen AI 9 HX 370 (24) @ 5.16 GHz\r\n\u001b[32;1m          \u001b[36m.===\u001b[32m+\u001b[36m==================\u001b[32m+++++++:\u001b[0m                 \u001b[36;1mGPU\u001b[0m: AMD Radeon 890M Graphics [Integrated]\r\n\u001b[32;1m           \u001b[36m.-=======================\u001b[32m+++:\u001b[0m                  \u001b[36;1mMemory\u001b[0m: 7.17 GiB / 46.66 GiB (\u001b[32m15%\u001b[0m)\r\n\u001b[32;1m             \u001b[30m..........................\u001b[0m                   \u001b[36;1mSwap\u001b[0m: 3.95 MiB / 46.66 GiB (\u001b[32m0%\u001b[0m)\r\n                                                          \u001b[36;1mDisk (/)\u001b[0m: 429.44 GiB / 927.51 GiB (\u001b[32m46%\u001b[0m) - btrfs\r\n                                                          \u001b[36;1mLocal IP (enp195s0)\u001b[0m: 192.168.4.65/22\r\n                                                          \u001b[36;1mLocale\u001b[0m: en_US.UTF-8\r\n                                                          \r\n                                                          \u001b[40m   \u001b[41m   \u001b[42m   \u001b[43m   \u001b[44m   \u001b[45m   \u001b[46m   \u001b[47m   \u001b[0m\r\n                                                          \u001b[100m   \u001b[101m   \u001b[102m   \u001b[103m   \u001b[104m   \u001b[105m   \u001b[106m   \u001b[107m   \u001b[0m\r\n\u001b[34m~/Godot-Design-Docs\r\n\u001b[35m❯\u001b[0m ls\r\n\u001b[34;1md\u001b[33mr\u001b[31mw\u001b[32mx\u001b[33;22mr\u001b[90;1m-\u001b[32;22mx\u001b[33mr\u001b[90;1m-\u001b[32;22mx\u001b[0m   \u001b[90;1m-\u001b[0m \u001b[33;1mphil\u001b[0m \u001b[34m14 Jun 19:12\u001b[0m \u001b[34m \u001b[1m.obsidian\r\nd\u001b[33mr\u001b[31mw\u001b[32mx\u001b[33;22mr\u001b[90;1m-\u001b[32;22mx\u001b[33mr\u001b[90;1m-\u001b[32;22mx\u001b[0m   \u001b[90;1m-\u001b[0m \u001b[33;1mphil\u001b[0m \u001b[34m14 Jun 19:30\u001b[0m \u001b[34m \u001b[1mDocumentation\r\n\u001b[0m.\u001b[33;1mr\u001b[31mw\u001b[90m-------\u001b[0m  \u001b[32m34\u001b[0m \u001b[33;1mphil\u001b[0m \u001b[34m14 Jun 18:50\u001b[0m  .directory\r\n.\u001b[33;1mr\u001b[31mw\u001b[90m-\u001b[33;22mr\u001b[90;1m--\u001b[33;22mr\u001b[90;1m--\u001b[0m   \u001b[32m0\u001b[0m \u001b[33;1mphil\u001b[0m \u001b[34m14 Jun 19:29\u001b[0m  Dashboard.md\r\n.\u001b[33;1mr\u001b[31mw\u001b[90m-\u001b[33;22mr\u001b[90;1m--\u001b[33;22mr\u001b[90;1m--\u001b[0m \u001b[32m127\u001b[0m \u001b[33;1mphil\u001b[0m \u001b[34m14 Jun 19:28\u001b[0m  'Task Board.md'\r\n\r\n\u001b[34m~/Godot-Design-Docs\r\n\u001b[35m❯\u001b[0m \u001b[?66h\u001b[?2004h",
+      "closedAt": 1781493027201
+    }
+  ],
+  "enableClaudeIntegration": false,
+  "claudeSessionsDir": "",
+  "claudeRegistryPath": "claude-sessions.md",
+  "claudeSessionsMax": 25,
+  "tabColorTintsBackground": true,
+  "tabColors": [
+    {
+      "name": "None",
+      "value": "",
+      "tintStrength": 0,
+      "builtin": true
+    },
+    {
+      "name": "Vermilion",
+      "value": "#FC3634",
+      "tintStrength": 12,
+      "builtin": true
+    },
+    {
+      "name": "Sky Blue",
+      "value": "#25D0F7",
+      "tintStrength": 12,
+      "builtin": true
+    },
+    {
+      "name": "Gold",
+      "value": "#FFD700",
+      "tintStrength": 12,
+      "builtin": true
+    },
+    {
+      "name": "Mint",
+      "value": "#18BC9C",
+      "tintStrength": 12,
+      "builtin": true
+    },
+    {
+      "name": "Azure",
+      "value": "#007BFF",
+      "tintStrength": 12,
+      "builtin": true
+    },
+    {
+      "name": "Purple",
+      "value": "#A991D4",
+      "tintStrength": 12,
+      "builtin": true
+    }
+  ],
+  "tabBarPosition": "top",
+  "wikiLinkAutocomplete": false,
+  "wikiLinkInsertMode": "wikilink"
+}

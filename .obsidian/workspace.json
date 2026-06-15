@@ -1,0 +1,259 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "f7fa81d4fad54709",
+        "type": "split",
+        "children": [
+          {
+            "id": "0770a036a9ff2591",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "e211da2872aecefb",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Dashboard.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Dashboard"
+                }
+              }
+            ]
+          },
+          {
+            "id": "d321a8e768cc66d1",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "899d9168ac7016a9",
+                "type": "leaf",
+                "state": {
+                  "type": "terminal-view",
+                  "state": {
+                    "tabs": [
+                      {
+                        "name": "Terminal 1",
+                        "color": "",
+                        "cwd": "/home/phil/Godot-Design-Docs",
+                        "bufferSerial": "\u001b[36;1m           \u001b[30m.\u001b[36m-------------------------:\u001b[0m                    \u001b[36;1mphil\u001b[0m@\u001b[36;1mhive\r\n          .\u001b[32m+=\u001b[36m========================.\u001b[0m                    ---------\r\n\u001b[36;1m         :\u001b[32m++\u001b[36m===\u001b[32m++===\u001b[36m===============-       :\u001b[32m++\u001b[36m-\u001b[0m           \u001b[36;1mOS\u001b[0m: CachyOS x86_64\r\n\u001b[36;1m        :\u001b[32m*++\u001b[36m====\u001b[32m+++++==\u001b[36m===========-        .==:\u001b[0m           \u001b[36;1mHost\u001b[0m: AI Series (1.0)\r\n\u001b[36;1m       -\u001b[32m*+++\u001b[36m=====\u001b[32m+***++=\u001b[36m=========:\u001b[0m                        \u001b[36;1mKernel\u001b[0m: Linux 7.0.12-1-cachyos\r\n\u001b[36;1m      =\u001b[32m*++++=\u001b[36m=======------------:\u001b[0m                         \u001b[36;1mUptime\u001b[0m: 6 hours, 52 mins\r\n\u001b[36;1m     =\u001b[32m*+++++=\u001b[36m====-                     \u001b[30m...\u001b[0m                \u001b[36;1mPackages\u001b[0m: 1724 (pacman)\r\n\u001b[36;1m   .\u001b[32m+*+++++\u001b[36m=-===:                    .\u001b[32m=+++=\u001b[36m:\u001b[0m              \u001b[36;1mShell\u001b[0m: fish 4.7.1\r\n\u001b[36;1m  :\u001b[32m++++\u001b[36m=====-==:                     -***\u001b[32m**\u001b[36m+\u001b[0m              \u001b[36;1mDisplay (G24M2020G)\u001b[0m: 1920x1080 in 24\", 60 Hz [External] *\r\n\u001b[36;1m :\u001b[32m++=\u001b[36m=======-=.                      .=+**+\u001b[30m.\u001b[0m              \u001b[36;1mDisplay (G24M2020G)\u001b[0m: 1920x1080 in 24\", 60 Hz [External]\r\n\u001b[36;1m.\u001b[32m+\u001b[36m==========-.                          \u001b[30m.\u001b[0m                 \u001b[36;1mDE\u001b[0m: KDE Plasma 6.6.5\r\n\u001b[36;1m :\u001b[32m+++++++\u001b[36m====-                                \u001b[30m.\u001b[36m--==-\u001b[30m.\u001b[0m     \u001b[36;1mWM\u001b[0m: KWin (Wayland)\r\n\u001b[36;1m  :\u001b[32m++\u001b[36m==========.                             \u001b[30m:\u001b[32m+++++++\u001b[30m:\u001b[0m    \u001b[36;1mWM Theme\u001b[0m: Breeze\r\n\u001b[30;1m   \u001b[36m.-===========.                            =*****+*+\u001b[0m    \u001b[36;1mTheme\u001b[0m: Breeze (Dark) [Qt], Breeze-Dark [GTK2], Breeze [GTK3]\r\n\u001b[36;1m    .-===========:                           .+*****+:\u001b[0m    \u001b[36;1mIcons\u001b[0m: breeze-dark [Qt], breeze-dark [GTK2/3/4]\r\n\u001b[36;1m      -=======\u001b[32m++++\u001b[36m:::::::::::::::::::::::::-:  \u001b[30m.\u001b[36m---:\u001b[0m      \u001b[36;1mFont\u001b[0m: Noto Sans (10pt) [Qt], Noto Sans (10pt) [GTK2/3/4]\r\n\u001b[36;1m       :======\u001b[32m++++\u001b[36m====\u001b[32m+++******************=.\u001b[0m             \u001b[36;1mCursor\u001b[0m: breeze (24px)\r\n\u001b[32;1m        \u001b[36m:=====\u001b[32m+++\u001b[36m==========\u001b[32m++++++++++++++*-\u001b[0m               \u001b[36;1mTerminal\u001b[0m: electron\r\n\u001b[32;1m         \u001b[36m.====\u001b[32m++\u001b[36m==============\u001b[32m++++++++++*-\u001b[0m                \u001b[36;1mCPU\u001b[0m: AMD Ryzen AI 9 HX 370 (24) @ 5.16 GHz\r\n\u001b[32;1m          \u001b[36m.===\u001b[32m+\u001b[36m==================\u001b[32m+++++++:\u001b[0m                 \u001b[36;1mGPU\u001b[0m: AMD Radeon 890M Graphics [Integrated]\r\n\u001b[32;1m           \u001b[36m.-=======================\u001b[32m+++:\u001b[0m                  \u001b[36;1mMemory\u001b[0m: 7.15 GiB / 46.66 GiB (\u001b[32m15%\u001b[0m)\r\n\u001b[32;1m             \u001b[30m..........................\u001b[0m                   \u001b[36;1mSwap\u001b[0m: 3.93 MiB / 46.66 GiB (\u001b[32m0%\u001b[0m)\r\n                                                          \u001b[36;1mDisk (/)\u001b[0m: 429.45 GiB / 927.51 GiB (\u001b[32m46%\u001b[0m) - btrfs\r\n                                                          \u001b[36;1mLocal IP (enp195s0)\u001b[0m: 192.168.4.65/22\r\n                                                          \u001b[36;1mLocale\u001b[0m: en_US.UTF-8\r\n                                                          \r\n                                                          \u001b[40m   \u001b[41m   \u001b[42m   \u001b[43m   \u001b[44m   \u001b[45m   \u001b[46m   \u001b[47m   \u001b[0m\r\n                                                          \u001b[100m   \u001b[101m   \u001b[102m   \u001b[103m   \u001b[104m   \u001b[105m   \u001b[106m   \u001b[107m   \u001b[0m\r\n\u001b[34m~/Godot-Design-Docs\r\n\u001b[35m❯\u001b[0m git \u001b[36minit\u001b[0m \u001b[?66h\u001b[?2004h"
+                      }
+                    ],
+                    "activeIndex": 0
+                  },
+                  "icon": "terminal",
+                  "title": "Terminal"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal"
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cbae060d7c25d273",
+    "type": "split",
+    "children": [
+      {
+        "id": "9f35df02b60db1ef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "db78432ed6b6054d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "644d4124a33a4f03",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7e6b603f49f8da53",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "63eea5968d446e60",
+    "type": "split",
+    "children": [
+      {
+        "id": "130c0d465efe2575",
+        "type": "tabs",
+        "dimension": 64.28571428571429,
+        "children": [
+          {
+            "id": "8714f6d2d14ddf2e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Dashboard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Dashboard"
+            }
+          },
+          {
+            "id": "ddb9f62208d1f07b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "a47fd5407db6bca1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "82e13f9dd8914d5c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "12c5e3e2fbf48ea3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Dashboard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Dashboard"
+            }
+          },
+          {
+            "id": "0afc477edf76ae89",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      },
+      {
+        "id": "170735f6f416be8d",
+        "type": "tabs",
+        "dimension": 35.714285714285715,
+        "children": [
+          {
+            "id": "5b0a27decf23a46e",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 378.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false,
+      "homepage:Open homepage": false,
+      "obsidian-kanban:Create new board": false,
+      "terminal:Open terminal": false,
+      "lean-terminal:Open terminal": false
+    }
+  },
+  "active": "899d9168ac7016a9",
+  "lastOpenFiles": [
+    "Dashboard.md",
+    "Documentation",
+    "Task Board.md",
+    "Welcome.md"
+  ]
+}
